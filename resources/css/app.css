@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@source "../views";
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+[x-cloak] {
+    @apply hidden;
+}
+
+@theme {
+    --color-primary: #3b82f6;
+    --color-secondary: #1e40af;
+    --color-dark: #1f2937;
+    --color-light: #f3f4f6;
+    --font-family-poppins: "Poppins", sans-serif;
+}
+
+/* Custom components */
+.btn-primary {
+    @apply bg-primary text-white px-4 py-2 rounded hover:bg-secondary transition-colors;
+}
